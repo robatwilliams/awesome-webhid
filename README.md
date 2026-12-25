@@ -105,6 +105,7 @@ None yet.
 ## Real-world applications
 * [Ergometer Space](https://ergometer-space.org) - Track your indoor rowing exercise, alone or with other online users.
 * [Kraken Kitty Edition Controller](https://sarahemm.github.io/razerkitty-webhid/) - Control the LED lighting on your Razer Kraken Kitty Edition headset.
+* [PadLab 3D](https://ao-io.github.io/controller-calibrator/) - Calibrate a Sony DualSense's sticks in its firmware and test its adaptive triggers and motion sensors (see [AO-IO/controller-calibrator](https://github.com/AO-IO/controller-calibrator)).
 * [Remap](https://remap-keys.app) - Customize a keyboard's keymap (see [remap-keys/remap](https://github.com/remap-keys/remap)).
 
 
