@@ -77,6 +77,7 @@ None yet.
 * [USBDeview](https://www.nirsoft.net/utils/usb_devices_view.html) - View device information.
 * [USB Device Tree Viewer](https://www.uwe-sieber.de/usbtreeview_e.html) - View device information including interface and HID descriptors.
 * [node-hid](https://github.com/node-hid/node-hid) - Cross-platform library for accessing USB HID devices from Node.js or Electron.
+*  [ControllerTest HID Device Viewer](https://controllertest.com/tools/hid-device-viewer/) - WebHID device info, collections, and raw input reports in the browser; the decoded report view is experimental.
 
 
 ## Bluetooth, USB, & HID reference
